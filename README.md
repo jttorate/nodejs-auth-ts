@@ -7,6 +7,8 @@ A simple authentication system built with **Node.js**, **Express**, and **TypeSc
 - Token Blacklisting (Logout)
 - Protected Routes
 
+---
+
 ## Features
 
 - User Registration
@@ -17,11 +19,15 @@ A simple authentication system built with **Node.js**, **Express**, and **TypeSc
 - Logout with Token Revocation
 - Protected Route (`/profile`)
 
+---
+
 ## Tech Stack
 
 - TypeScript
 - Node.js
 - Express.js
+
+---
 
 ## Project Structure
 
@@ -45,10 +51,14 @@ A simple authentication system built with **Node.js**, **Express**, and **TypeSc
 └── tsconfig.json
 ```
 
+---
+
 ## Environment Setup
 
 - Rename .env.example → .env
 - Open the file and update the required variables
+
+---
 
 ## Installation
 
@@ -71,6 +81,8 @@ Once the server is running, open your browser and visit:
 ```
 http://localhost:4000
 ```
+
+---
 
 ## API Endpoints
 
